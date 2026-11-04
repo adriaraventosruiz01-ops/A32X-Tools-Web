@@ -179,6 +179,8 @@ PAIRS = {
     '"Your part numbers, always at hand."': '"你的件号，随时在手。"',
     'title: "E/E TOUR"': 'title: "电子设备舱导览"',
     '"Locate the box with real aircraft images."': '"通过真实飞机照片找到设备位置。"',
+    'title: "WHEEL WELL TOUR"': 'title: "主起落架舱导览"',
+    '"Never get lost in the wheel well: every component marked on real photos."': '"在主起落架舱不再迷路：真实照片上标出每个部件。"',
     '"ANNUNCIATOR LIGHT SEARCH"': '"告警灯搜索"',
     '"Find an annunciator light and see its procedure, related circuit breakers with panel photos, and computers."':
         '"找到告警灯，查看其程序、相关跳开关的面板照片以及相关计算机。"',
@@ -188,9 +190,9 @@ PAIRS = {
     'title: "Annunciator Lights"': 'title: "告警灯"',
     '"Every 737 NG annunciator light by ATA chapter: what it means, the associated procedure, fault modes, LRUs involved, related circuit breakers, linked MEL items with a NO DISPATCH warning, and your own notes. Includes an MEL due-date calculator that works in UTC."':
         '"按 ATA 章节收录每一盏 737 NG 告警灯：含义、相关程序、故障模式、涉及的 LRU、相关跳开关、带 NO DISPATCH（不可放行）警告的关联 MEL 项目，以及你自己的笔记。内置按 UTC 计算的 MEL 到期日计算器。"',
-    'title: "E/E Tour"': 'title: "电子设备舱导览"',
-    '"A photographic walkthrough of the electrical and electronic compartment. Real bay photos with each LRU position marked on top, plus the circuit breaker panels with the exact position of every CB."':
-        '"电子电气设备舱的照片式导览。在真实的设备架照片上标出每个 LRU 的位置，跳开关面板上也标出了每个跳开关的准确位置。"',
+    'title: "Aircraft Tours"': 'title: "飞机导览"',
+    '"Photo tours of the E/E compartment and the main landing gear wheel well. See where every computer and component sits on real aircraft photos, with a short description of each, plus the circuit breaker panels with the exact position of every CB."':
+        '"电子设备舱和主起落架舱的照片导览。在真实飞机照片上查看每台计算机和每个部件的位置，并附简短说明；跳开关面板上也标出了每个跳开关的准确位置。"',
     'title: "Circuit Breakers"': 'title: "跳开关"',
     '"Search any circuit breaker and open the panel viewer with its location pinpointed."': '"搜索任意跳开关，打开面板视图即可精确定位。"',
     'title: "Common PN"': 'title: "常用件号"',
@@ -206,8 +208,8 @@ PAIRS = {
     # Structured data feature lists in <head>
     '"ECAM Troubleshooting, ECAM Resets, Structural Damage Reports, Electrical Contacts, Alpha Callups, Common Part Numbers"':
         '"ECAM 排故, ECAM 复位, 结构损伤报告, 电气触点, Alpha Callups, 常用件号"',
-    '"Annunciator Lights by ATA Chapter, MEL Due Date Calculator, E/E Compartment Photo Tour, Circuit Breaker Panels, Common Part Numbers, Damage Reports, Offline Global Search"':
-        '"按 ATA 章节的告警灯, MEL 到期日计算器, 电子设备舱照片导览, 跳开关面板, 常用件号, 损伤报告, 离线全局搜索"',
+    '"Annunciator Lights by ATA Chapter, MEL Due Date Calculator, E/E Compartment Photo Tour, Wheel Well Photo Tour, Circuit Breaker Panels, Common Part Numbers, Damage Reports, Offline Global Search"':
+        '"按 ATA 章节的告警灯, MEL 到期日计算器, 电子设备舱照片导览, 主起落架舱照片导览, 跳开关面板, 常用件号, 损伤报告, 离线全局搜索"',
 }
 
 # <head> of each Chinese page (crawlers read these before any script runs).

@@ -10,8 +10,8 @@
 - [A32X Tools 中文介绍](https://www.a32xtools.com/zh/a32x-tools/): A320 ECAM 复位程序、跳开关及面板照片、A320neo 电子设备舱照片导览、结构损伤报告、电气触点、Alpha Callups 和常用件号。
 - [A330 Tools](https://www.a32xtools.com/a330-tools/): ECAM reset procedures with circuit breakers and panel photos, structural damage reports, electrical contacts, Alpha Callups and common part numbers for the A330.
 - [A330 Tools 中文介绍](https://www.a32xtools.com/zh/a330-tools/): A330 ECAM 复位程序、跳开关及面板照片、结构损伤报告、电气触点、Alpha Callups 和常用件号。
-- [737 Tools · Annunciator Lights](https://www.a32xtools.com/737-tools/): every 737 NG annunciator light by ATA chapter with fault modes, LRUs, circuit breakers and MEL items; photographic E/E compartment tour; circuit breaker panels; common part numbers; damage reports; MEL due-date calculator.
-- [737 Tools 中文介绍](https://www.a32xtools.com/zh/737-tools/): 按 ATA 章节整理的 737 NG 告警灯（故障模式、LRU、跳开关、MEL）、电子设备舱照片导览、跳开关面板、常用件号、损伤报告和 MEL 到期日计算器。
+- [737 Tools · Annunciator Lights](https://www.a32xtools.com/737-tools/): every 737 NG annunciator light by ATA chapter with fault modes, LRUs, circuit breakers and MEL items; photographic tours of the E/E compartment and the main gear wheel well; circuit breaker panels; common part numbers; damage reports; MEL due-date calculator.
+- [737 Tools 中文介绍](https://www.a32xtools.com/zh/737-tools/): 按 ATA 章节整理的 737 NG 告警灯（故障模式、LRU、跳开关、MEL）、电子设备舱和主起落架舱照片导览、跳开关面板、常用件号、损伤报告和 MEL 到期日计算器。
 
 ## Download / 下载
 
