@@ -182,6 +182,8 @@
 
     .wrap { max-width: 1100px; margin: 0 auto; padding: 40px 18px; width: 100%; }
     .section { padding: 36px 0; }
+    main.wrap { padding-top: 0; }
+    header.hero, header.hero > .wrap { padding-bottom: 0; }
     .section-title {
       font-family: "Space Grotesk", "IBM Plex Sans", system-ui;
       font-size: 24px;
@@ -993,6 +995,25 @@
         font-size: 7px;
       }
     }
+    @media (max-width: 480px) {
+      /* Hidden visually so the three aircraft fit; screen readers still read it. */
+      .productSwitchLabel {
+        position: absolute;
+        width: 1px;
+        height: 1px;
+        padding: 0;
+        margin: -1px;
+        overflow: hidden;
+        clip: rect(0 0 0 0);
+        white-space: nowrap;
+        border: 0;
+      }
+      .productSwitch [data-product] {
+        padding: 10px 6px;
+        letter-spacing: 0.3px;
+        white-space: nowrap;
+      }
+    }
     .rating-display {
       display: flex;
       align-items: center;
@@ -1114,6 +1135,7 @@
       max-width: 520px;
       width: 100%;
       margin: 0 auto;
+      transition: height 0.3s ease;
     }
     .reviews-track-outer:active { cursor: grabbing; }
     .reviews-track {
@@ -1664,13 +1686,6 @@
           <button class="carousel-arrow-btn" id="reviewsNext" aria-label="下一条评价">&#8250;</button>
         </div>
       </section>
-
-        <aside class="links sideCard" style="padding: 4px 0 8px;">
-          <a class="link" id="privacyMainLink" href="/privacy">隐私政策（英文）</a>
-          <a class="link" id="supportMainLink" href="/support">支持 / 常见问题（英文）</a>
-          <a class="link" id="emailMainLink" href="mailto:info@a32xtools.com">需要帮助？给我们发邮件</a>
-          <a class="link langLink" href="/a32x-tools/?lang=en" hreflang="en" lang="en" onclick="try{localStorage.setItem('lang','en')}catch(e){}">English version</a>
-        </aside>
     </div>
   </header>
 
@@ -1693,6 +1708,13 @@
       <h2 class="section-title">免责声明</h2>
       <div class="disclaimer" id="disclaimerText">A32X Tools 仅供培训和参考使用，不能替代空客官方文件。ECAM 信息、复位程序、结构损伤报告以及 AMM/MEL/ESPM 参考仅作为学习辅助资料。在执行任何维修或运行工作前，请务必查阅最新的空客官方手册。Airbus 和 A320 是其各自所有者的商标，与本应用无关联。</div>
     </section>
+
+    <aside class="links sideCard" style="padding: 4px 0 8px;">
+      <a class="link" id="privacyMainLink" href="/privacy">隐私政策（英文）</a>
+      <a class="link" id="supportMainLink" href="/support">支持 / 常见问题（英文）</a>
+      <a class="link" id="emailMainLink" href="mailto:info@a32xtools.com">需要帮助？给我们发邮件</a>
+      <a class="link langLink" href="/a32x-tools/?lang=en" hreflang="en" lang="en" onclick="try{localStorage.setItem('lang','en')}catch(e){}">English version</a>
+    </aside>
 
     <div style="margin-top:28px; padding-top:18px; border-top:1px solid var(--border2);">
       <div class="footer" id="footerText">© 2026 A32X Tools — A320 ECAM 复位 版权所有。</div>
@@ -2261,6 +2283,9 @@
       const track = document.getElementById('reviewsTrack');
       if (outer && track) {
         track.style.transform = `translateX(-${_carouselIdx * outer.offsetWidth}px)`;
+        // The track is as tall as the longest review: fit the window to the review shown.
+        const card = track.children[_carouselIdx];
+        if (card) outer.style.height = `${card.offsetHeight}px`;
       }
       document.querySelectorAll('.carousel-dot-btn').forEach((d, i) => d.classList.toggle('active', i === _carouselIdx));
     }
@@ -2307,6 +2332,8 @@
       window.addEventListener('resize', () => _carouselGoto(_carouselIdx), { signal: sig });
       section.hidden = false;
       _carouselGoto(0);
+      // Web fonts can change the review heights once they load.
+      if (document.fonts) document.fonts.ready.then(() => _carouselGoto(_carouselIdx));
       _carouselStart();
     }
 

@@ -173,6 +173,8 @@
 
     .wrap { max-width: 1100px; margin: 0 auto; padding: 40px 18px; width: 100%; }
     .section { padding: 36px 0; }
+    main.wrap { padding-top: 0; }
+    header.hero, header.hero > .wrap { padding-bottom: 0; }
     .section-title {
       font-family: "Space Grotesk", "IBM Plex Sans", system-ui;
       font-size: 24px;
@@ -984,6 +986,25 @@
         font-size: 7px;
       }
     }
+    @media (max-width: 480px) {
+      /* Hidden visually so the three aircraft fit; screen readers still read it. */
+      .productSwitchLabel {
+        position: absolute;
+        width: 1px;
+        height: 1px;
+        padding: 0;
+        margin: -1px;
+        overflow: hidden;
+        clip: rect(0 0 0 0);
+        white-space: nowrap;
+        border: 0;
+      }
+      .productSwitch [data-product] {
+        padding: 10px 6px;
+        letter-spacing: 0.3px;
+        white-space: nowrap;
+      }
+    }
     .rating-display {
       display: flex;
       align-items: center;
@@ -1391,13 +1412,6 @@
         </div>
       </div>
       </section>
-
-        <aside class="links sideCard" style="padding: 4px 0 8px;">
-          <a class="link" id="privacyMainLink" href="/privacy-737">隐私政策（英文）</a>
-          <a class="link" id="supportMainLink" href="/support-737">支持 / 常见问题（英文）</a>
-          <a class="link" id="emailMainLink" href="mailto:info@a32xtools.com">需要帮助？给我们发邮件</a>
-          <a class="link langLink" href="/737-tools/?lang=en" hreflang="en" lang="en" onclick="try{localStorage.setItem('lang','en')}catch(e){}">English version</a>
-        </aside>
     </div>
   </header>
 
@@ -1420,6 +1434,13 @@
       <h2 class="section-title">免责声明</h2>
       <div class="disclaimer" id="disclaimerText">仅供培训和参考。本应用用于飞机系统学习和故障模拟，信息可能不是最新的，也可能不适用于特定机队。本独立应用与任何制造商均无关联，不能替代批准的 AMM、MEL 或官方文件。</div>
     </section>
+
+    <aside class="links sideCard" style="padding: 4px 0 8px;">
+      <a class="link" id="privacyMainLink" href="/privacy-737">隐私政策（英文）</a>
+      <a class="link" id="supportMainLink" href="/support-737">支持 / 常见问题（英文）</a>
+      <a class="link" id="emailMainLink" href="mailto:info@a32xtools.com">需要帮助？给我们发邮件</a>
+      <a class="link langLink" href="/737-tools/?lang=en" hreflang="en" lang="en" onclick="try{localStorage.setItem('lang','en')}catch(e){}">English version</a>
+    </aside>
 
     <div style="margin-top:28px; padding-top:18px; border-top:1px solid var(--border2);">
       <div class="footer" id="footerText">© 2026 737 Tools · 告警灯 版权所有。</div>

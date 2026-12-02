@@ -1008,6 +1008,25 @@
         font-size: 7px;
       }
     }
+    @media (max-width: 480px) {
+      /* Hidden visually so the three aircraft fit; screen readers still read it. */
+      .productSwitchLabel {
+        position: absolute;
+        width: 1px;
+        height: 1px;
+        padding: 0;
+        margin: -1px;
+        overflow: hidden;
+        clip: rect(0 0 0 0);
+        white-space: nowrap;
+        border: 0;
+      }
+      .productSwitch [data-product] {
+        padding: 10px 6px;
+        letter-spacing: 0.3px;
+        white-space: nowrap;
+      }
+    }
     .rating-display {
       display: flex;
       align-items: center;
