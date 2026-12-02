@@ -134,7 +134,9 @@ def locate(text, element_id):
 
 
 def translate(src, head_key, en_path, zh_path):
-    s = src
+    # The English FAQ (section, styles and FAQPage data) stays on the English page;
+    # the Chinese page gets its own FAQ below.
+    s = re.sub(r"\s*<!-- en-faq -->.*?<!-- /en-faq -->", "", src, flags=re.S)
     for en in sorted(PAIRS, key=len, reverse=True):
         s = s.replace(en, PAIRS[en])
 

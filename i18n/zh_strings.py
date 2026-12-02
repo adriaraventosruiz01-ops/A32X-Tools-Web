@@ -181,6 +181,16 @@ PAIRS = {
     '"Locate the box with real aircraft images."': '"通过真实飞机照片找到设备位置。"',
     'title: "WHEEL WELL TOUR"': 'title: "主起落架舱导览"',
     '"Never get lost in the wheel well: every component marked on real photos."': '"在主起落架舱不再迷路：真实照片上标出每个部件。"',
+    # App tour captions shown on the 737 Tools page.
+    '"Central hub for Boeing 737 NG line maintenance."': '"波音 737 NG 航线维修的一站式入口。"',
+    '"For each light, the procedure, the computers involved and the related circuit breakers with panel photos."':
+        '"每盏灯的处理程序、涉及的计算机以及相关跳开关，并附面板照片。"',
+    '"Log damage findings with photos and share the report as a PDF."': '"用照片记录损伤发现，并以 PDF 分享报告。"',
+    '"Every 737 NG annunciator light by ATA chapter, with linked MEL items and NO DISPATCH warnings."':
+        '"按 ATA 章节收录每一盏 737 NG 告警灯，附关联 MEL 项目和 NO DISPATCH（不可放行）警告。"',
+    '"Frequently used part numbers by zone and category, with real photos."': '"常用件号按区域和类别整理，附真实照片。"',
+    '"Real photos of the E/E compartment showing where each computer sits."': '"电子设备舱真实照片，标明每台计算机的位置。"',
+    '"Photo tour of the main landing gear wheel well with each component identified."': '"主起落架舱照片导览，逐一标出每个部件。"',
     '"ANNUNCIATOR LIGHT SEARCH"': '"告警灯搜索"',
     '"Find an annunciator light and see its procedure, related circuit breakers with panel photos, and computers."':
         '"找到告警灯，查看其程序、相关跳开关的面板照片以及相关计算机。"',
